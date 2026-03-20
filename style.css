@@ -1,40 +1,55 @@
-body{
-    font-family: Arial, sans-serif;    
-}
-
-.meu-card{   
-    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-    overflow: hidden;
-    margin: 0px auto;
-    width: 220px;    
+.card-interativo{
+    width: 260px;
     border-radius: 15px;
+    transition: 0.3s ease;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 auto;
 }
-.cabecalho{
-    height: 80px;
+.card-interativo:hover{
+    transform: translateY(-5px);
+    box-shadow: none;
+}
+.imagem{
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #9b59b6;
-   
-    color: white;
-   
-}
-.conteudo{
-    padding: 15px 15px;
-}
-.titulo{
-    font-size: 16px;
-    font-weight: bold;    
-    margin-bottom: 8px;
+    height: 120px;
+    color: white;    
+    font-weight: bold;   
+    font-size: larger;
+    background-image: linear-gradient(45deg, darkorange, yellow);
+
     
 }
-.desc{
-    font-size: 12px;
-    color: gray;
-    margin-bottom: 12px;
+.corpo{
+    padding: 18px ;
 }
-.preco{
+.titulo{
     font-size: 18px;
     font-weight: bold;
-    color: #e74c3c;
-}   
+    margin-bottom: 10px;
+}
+.texto{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+.preco{
+    color: darkorange;
+    font-weight: bold;
+    margin-bottom: 20px
+}
+.botao{
+    background-color: rgb(60, 60, 253);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+}
+.botao:hover{
+    background-color: rgba(7, 7, 141, 0.8);
+}
