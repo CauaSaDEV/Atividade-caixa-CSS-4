@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;    
+}
+
+.meu-card{   
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+    margin: 0px auto;
+    width: 220px;    
+    border-radius: 15px;
+}
+.cabecalho{
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #9b59b6;
+   
+    color: white;
+   
+}
+.conteudo{
+    padding: 15px 15px;
+}
+.titulo{
+    font-size: 16px;
+    font-weight: bold;    
+    margin-bottom: 8px;
+    
+}
+.desc{
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 12px;
+}
+.preco{
+    font-size: 18px;
+    font-weight: bold;
+    color: #e74c3c;
+}   
